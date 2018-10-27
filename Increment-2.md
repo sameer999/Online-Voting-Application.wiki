@@ -1,4 +1,5 @@
 **TeamMember1**
+
 Name : Adisekhar Raju Uppalapati
 
 class Id : 55
@@ -27,9 +28,9 @@ Class Id : 33
 
 Name : Vivek maliye
 
-Second Increment Project Report:
+**Second Increment Project Report:**
 
-Existing services:
+**Existing services:**
 
 1. post vote
 
@@ -57,11 +58,11 @@ Existing services:
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(118).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(118).png)
 
-Unit testing:
+**Unit testing:**
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png)
 
-Implementation:
+**Implementation:**
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(115).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(115).png)
 
@@ -71,5 +72,16 @@ Implementation:
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(77).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(77).png)
 
-project management:
+**Project Management:**
 
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(78).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(78).png)
+
+**References:**
+
+1. www.thinkster.io
+
+2. https://www.w3schools.com
+
+3. www.bootswatch.com
+
+4. www.stackoverflow.com
