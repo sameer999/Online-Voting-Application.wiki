@@ -26,3 +26,50 @@ Name :  Siva Sameer Krishna Yarlagadda
 Class Id : 33
 
 Name : Vivek maliye
+
+Second Increment Project Report:
+
+Existing services:
+
+1. post vote
+
+2. get vote
+
+3. get specific vote
+
+4. delete vote
+
+5. post user response
+
+6. get vote result
+
+7. Sendgrid API
+
+8. Firebase Authentication
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(119).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(119).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(120).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(120).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(76).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(76).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(117).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(117).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(118).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(118).png)
+
+Unit testing:
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png)
+
+Implementation:
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(115).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(115).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(114).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(114).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(116).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(116).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(77).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(77).png)
+
+project management:
+
