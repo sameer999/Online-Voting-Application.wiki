@@ -42,6 +42,42 @@ Name : Vivek maliye
 
 **Implementation**
 
+Accessing services:
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(144).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(144).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(143).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(143).png)
+
+output Screenshots:
+
+Homepage
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(135).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(135).png)
+
+Google login using Firebase authentication
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(136).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(136).png)
+
+Admin page
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(137).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(137).png)
+
+Creating new poll
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(138).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(138).png)
+
+Displaying available polls
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(139).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(139).png)
+
+Casting vote
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(140).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(140).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(141).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(141).png)
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(142).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(142).png)
+
 
 **Unit testing:**
 
