@@ -32,45 +32,22 @@ Name : Vivek maliye
 
 **Existing services:**
 
-1. post vote
+1. Firebase Authentication
 
-2. get vote
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(145).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(145).png)
 
-3. get specific vote
+2. Firebase Database
 
-4. delete vote
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(147).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(147).png)
 
-5. post user response
+**Implementation**
 
-6. get vote result
-
-7. Sendgrid API
-
-8. Firebase Authentication
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(119).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(119).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(120).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(120).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(76).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(76).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(117).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(117).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(118).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(118).png)
 
 **Unit testing:**
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png)
 
-**Implementation:**
 
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(115).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(115).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(114).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(114).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(116).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(116).png)
-
-![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(77).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(77).png)
 
 **Project Management:**
 
