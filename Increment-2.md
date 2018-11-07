@@ -92,6 +92,14 @@ Displaying live results
 
 **Project Management:**
 
+Work completed:
+
+Authentication, Creation of poll, casting the vote and displaying the live results.
+
+Work to be completed:
+
+User-specific polls, Sending unique codes to voter's mail, Ask for comments during voting and perform sentiment analysis and implementation of the blockchain to store the results.
+
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(78).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(78).png)
 
 **References:**
