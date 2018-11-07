@@ -36,9 +36,12 @@ Name : Vivek maliye
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(145).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(145).png)
 
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(146).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(146).png)
+
 2. Firebase Database
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(147).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(147).png)
+
 
 **Implementation**
 
@@ -48,7 +51,8 @@ Accessing services:
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(143).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(143).png)
 
-output Screenshots:
+
+**output Screenshots:**
 
 Homepage
 
@@ -74,6 +78,8 @@ Casting vote
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(140).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(140).png)
 
+Displaying live results
+
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(141).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(141).png)
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(142).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(142).png)
@@ -82,7 +88,6 @@ Casting vote
 **Unit testing:**
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(121).png)
-
 
 
 **Project Management:**
@@ -95,6 +100,4 @@ Casting vote
 
 2. https://www.w3schools.com
 
-3. www.bootswatch.com
-
-4. www.stackoverflow.com
+3. www.stackoverflow.com
