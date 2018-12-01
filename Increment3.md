@@ -1,3 +1,7 @@
+
+# Project Increment-3
+
+
 **TeamMember1**
 
 Name : Adisekhar Raju Uppalapati
@@ -28,7 +32,7 @@ Class Id : 33
 
 Name : Vivek maliye
 
-**Second Increment Project Report:**
+**Third Increment Project Report:**
 
 **Existing services:**
 
@@ -79,6 +83,10 @@ Casting vote
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(140).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(140).png)
 
+Asking for comment
+
+![https://github.com/sameer999/Project/blob/master/increment2/Documenation/comment.png?raw=true](https://github.com/sameer999/Project/blob/master/increment2/Documenation/comment.png?raw=true)
+
 Displaying live results
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(141).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(141).png)
@@ -95,11 +103,11 @@ Displaying live results
 
 **Work completed:**
 
-Authentication, Creation of poll, casting the vote and displaying the live results.
+Authentication, Creation of poll, casting the vote and displaying the live results. User-specific polls, Sending unique codes to voter's mail, Ask for comments during voting and perform sentiment analysis.
 
-**Work to be completed:**
+**Work to be completed**
 
-User-specific polls, Sending unique codes to voter's mail, Ask for comments during voting and perform sentiment analysis and implementation of the blockchain to store the results.
+ Implementation of the blockchain to store the results.
 
 ![https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(78).png](https://github.com/sameer999/Project/blob/master/increment2/Documenation/Screenshot%20(78).png)
 
