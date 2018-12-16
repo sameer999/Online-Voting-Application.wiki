@@ -1,4 +1,4 @@
-# Project Increment-3
+# Final Project
 
 
 **TeamMember1**
@@ -31,7 +31,7 @@ Class Id : 33
 
 Name : Vivek maliye
 
-**Third Increment Project Report:**
+**Final Project Report:**
 
 **Existing services:**
 
@@ -112,8 +112,8 @@ Authentication, Creation of poll, casting the vote and displaying the live resul
 
 **References:**
 
-1. www.thinkster.io
+1. https://www.w3schools.com
 
-2. https://www.w3schools.com
+2. www.stackoverflow.com
 
-3. www.stackoverflow.com
+3. www.angular.io
